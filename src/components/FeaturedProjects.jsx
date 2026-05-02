@@ -13,7 +13,8 @@ function ProjectVisual({ project }) {
     <div style={{
       background: palette.bg,
       borderRadius: 20,
-      aspectRatio: '16/9',
+      width: '100%',
+      height: '280px',
       display: 'flex',
       flexDirection: 'column',
       alignItems: 'center',
@@ -42,16 +43,17 @@ function ProjectVisual({ project }) {
         <img src={project.image} alt={project.name} style={{ width: '100%', height: '100%', objectFit: 'cover', position: 'relative', zIndex: 1 }} />
       ) : (
         <>
-          <div style={{ fontSize: 56, position: 'relative', zIndex: 1, filter: 'drop-shadow(0 0 20px currentColor)' }}>{project.emoji}</div>
-          <div style={{ fontFamily: 'var(--fm)', fontSize: 11, color: project.color, letterSpacing: '2px', zIndex: 1, textShadow: `0 0 20px ${project.color}` }}>{project.label}</div>
-          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', justifyContent: 'center', padding: '0 20px', zIndex: 1 }}>
-            {project.tags.slice(0, 3).map(t => (
+          <div style={{ fontSize: 48, position: 'relative', zIndex: 1, filter: 'drop-shadow(0 0 20px currentColor)', marginBottom: 6 }}>{project.emoji}</div>
+          <div style={{ fontFamily: 'var(--fm)', fontSize: 10, color: project.color, letterSpacing: '2px', zIndex: 1, textShadow: `0 0 20px ${project.color}`, marginBottom: 6 }}>{project.label}</div>
+          <div style={{ display: 'flex', gap: 4, flexWrap: 'wrap', justifyContent: 'center', padding: '0 16px', zIndex: 1, maxWidth: '90%' }}>
+            {project.tags.slice(0, 2).map(t => (
               <span key={t} style={{
-                fontSize: 9, fontFamily: 'var(--fm)',
+                fontSize: 8, fontFamily: 'var(--fm)',
                 background: `rgba(${project.color === '#7c7fff' ? '124,127,255' : project.color === '#00e5b0' ? '0,229,176' : '255,107,107'},0.15)`,
                 border: `1px solid ${project.color}66`,
-                padding: '3px 10px', borderRadius: 6, color: project.color,
+                padding: '2px 8px', borderRadius: 4, color: project.color,
                 backdropFilter: 'blur(4px)',
+                whiteSpace: 'nowrap',
               }}>{t}</span>
             ))}
           </div>

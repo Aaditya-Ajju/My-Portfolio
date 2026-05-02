@@ -88,14 +88,26 @@ body::before {
     padding: 60px 20px;
   }
   
-  /* Hero adjustments */
+  /* Mobile Responsive Hero */
   #hero {
     padding: 60px 20px 40px !important;
   }
   
   #hero img {
     width: 280px !important;
-    height: 320px !important;
+    height: 280px !important;
+    max-width: 80vw !important;
+    max-height: 40vh !important;
+    object-position: center center !important;
+  }
+  
+  #hero .animate-fade-up {
+    margin-bottom: 20px !important;
+  }
+  
+  /* Fix orb overlap on mobile */
+  .orb {
+    opacity: 0.3 !important;
   }
   
   /* CTA Buttons */

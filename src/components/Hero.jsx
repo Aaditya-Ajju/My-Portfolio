@@ -96,11 +96,13 @@ export default function Hero() {
               src={personal.avatar}
               alt={personal.name}
               style={{
-                width: 500, height: 350, borderRadius: '20px',
+                width: 450, height: 450, borderRadius: '20px',
                 border: '2px solid rgba(124,127,255,0.5)',
                 objectFit: 'cover',
-                objectPosition: 'center top',
+                objectPosition: 'center center',
                 boxShadow: '0 8px 32px rgba(124,127,255,0.3)',
+                maxWidth: '90vw',
+                maxHeight: '50vh',
               }}
             />
             {/* Online dot */}
